@@ -1,0 +1,40 @@
+BluntMenu v1.9 - what the code can do on your PC (source read by searching it, 24 Dec 2026; not a line-by-line review)
+
+NETWORK
+  Kerosene's code had two uses, both plain HTTPS downloads through Windows (src/net.cpp):
+    - an update check at every start (git.kerosene.gg, then GitHub). REMOVED from use here: it is switched off in code.
+    - its Workshop (kerosene.gg), only after you turn it on. HIDDEN here: workshop_page=1 in settings.ini shows it.
+  So BluntMenu goes online for nothing by default. No webhooks, sockets, or web addresses other than those were found.
+  ViceHook.dll 0.29.2 has its own update check, off unless you say yes to it.
+
+KEYBOARD, CLIPBOARD
+  Keys are read to run the menu and its text boxes. The clipboard is read when you paste into a text box and written when you
+  copy from one. No code was found that saves or sends keys.
+
+PROGRAMS, REGISTRY
+  ShellExecute opens the theme and exports folders in Explorer. The one registry write (src/wine.cpp) is for Linux (Wine).
+
+FILES
+  Writes in mods\BluntMenu. v1.2 adds presets, profiles, maps, challenge courses and records there.
+  v1.3 adds weed_empire.ini, turf.ini, cop.ini, heists.ini, gigs.ini, modes.ini, business.ini, strains.ini, job_key.ini, low_fps.ini, pet_dog.ini, option_check.txt, and what Lua scripts save.
+  v1.9 adds setup.ini, rules.ini, stats.ini, photo.ini, pin.ini (a hash of the four numbers), fix_report.txt and the "shared" folder. Nothing is sent anywhere: you send files yourself.
+  Setups from other people are read as plain text with limits. They can switch options on; yours is saved first.
+  Maps from other people are read as plain text with limits, never run. At the first start it copies *.ini from mods\Kerosene if there is one.
+
+LUA MENUS (v1.3)
+  Runs the .lua files in mods\BluntMenu\lua (Lua 5.4.7, source from lua.org, checked by SHA-256, compiled in).
+  Scripts have no file, program, network or debug functions: that code is left out. Compiled Lua is refused.
+  Each script has a time limit, 32 MB of memory and 30 spawned things. A script can still change your game and your
+  menu options, so run only scripts you trust.
+
+GAME MEMORY
+  It changes the running game's memory (that is how a mod menu works), checked for build 1.0.2.1.
+
+DOWNLOADED PARTS
+  ViceHook.dll and xinput1_4.dll: the official 0.29.2 release, checked against the release's SHA-256.
+  SafetyHook 0.7.0 (source, compiled in): a pinned download checked by hash.
+
+ANTIVIRUS
+  On 24 Dec 2026 ESET deleted a file the g++ linker had just made ("Win64/GenKryptik.HYGD"). By timing it was
+  scooter_focus_test.exe, a unit test compiled from tests/scooter_focus_test.cpp. Its source is 77 lines that only use the
+  test's own memory: a false alarm. It is not part of the menu. That test has not been run.

@@ -1,0 +1,8 @@
+# Never on GitHub: the zip goes under Releases, and these stay on your PC
+release/
+UPLOAD.bat
+upload.ps1
+*.log
+*.ini
+*.asi
+*.dll

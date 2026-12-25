@@ -31,7 +31,7 @@
 
 | Play style | What you can do |
 | :--- | :--- |
-| 🏎️ **Getaway driver** | Repair and repaint your car, adjust its stance or tune it for drifting. Drive up walls and across water, then park it in your garage. |
+| 🏎️ **Getaway driver** | Repair and repaint your car, adjust its stance or tune it for drifting. Merge it with other cars, give it another car’s handling, bolt a jet cannon on the roof, drive up walls and across water, then park it in your garage. |
 | 🦸 **Hero or villain** | Play as Spider-Man, Superman, Ghost Rider, The Flash, Thor, Iron Man, Deadpool or Black Panther. Or go bad as Venom, Joker, Green Goblin or Thanos. |
 | 💰 **Heists** | Hit stores, banks and armored trucks. Try a prison break or see how long you last in Wanted Survival. |
 | 🚓 **Day jobs** | Patrol as a cop, hunt bounties, pick up taxi fares, haul freight or run a business. |
@@ -54,7 +54,40 @@
 
 </details>
 
-## New in v2.0
+## New in v2.3
+
+- **Car Guns** now use the game's own gun models: the attack helicopter's guns and pods, the Rhino tank's turret, the APC's and the army truck's. **Gun Model** picks one, or leaves it to the gun you chose. The jet's own cannon is part of its body, so the Jet Cannon wears the attack helicopter's guns. If a model can't be taken off its vehicle, the old tubes are used.
+
+<details>
+<summary><strong>New in v2.2</strong></summary>
+
+- **Car Guns** (Vehicle): a jet cannon, jet missiles, a tank cannon, a minigun, a heavy machine gun or a grenade launcher on any car or bike. It follows where you look or shoots straight ahead, and sits on the roof, the hood, both sides or the back.
+- **Parts From Other Cars** (Vehicle > Paint & Looks): put any vehicle's parts on yours, or copy the wheels, paint, lights and engine parts of the car you look at. Parts made for another model may not show, or may sit in the wrong place.
+- **Merge Cars**: the added cars are solid now. Cars and walls hit them, and a wall that stops them stops you. Turn **Solid** off for the old way.
+
+</details>
+
+<details>
+<summary><strong>New in v2.1</strong></summary>
+
+- **Merge Cars** (Vehicle): put up to three other cars on the one you drive: inside each other, one long car, back to back, on the front, side by side or on the roof. Move and turn them, paint them all one color, and save the mix. They drive as one car: yours.
+- **Handling Swap** (Vehicle): your car handles like the one you look at, or like any car from the list. Choose what to take (weight, gears, grip, brakes, steering) and how much, save handling you like, or keep it on every car you drive. An engine's strength can't be read, so **Match Its Speed** is an estimate.
+
+</details>
+
+<details>
+<summary><strong>New in v2.0.3</strong></summary>
+
+- **Launch Up** works on foot, and **Opacity** is kept up every frame.
+- **Option Checker**: shows the right game build, says when something else has to be off first, waits longer for its car, and no longer calls car options broken when no car came.
+- Spawned vehicles get up to 20 seconds to load on slower PCs.
+- **Find A Protest** (People → Everyone Can Die): drive around with it on, and the game’s protesters get a label. **Go To The Last Protest** takes you back to where they were.
+- **Prostitutes** (Jobs & Heists → Street Jobs): pick one up, drive to a hidden spot and pay, and your health comes back. Nothing explicit is shown.
+
+</details>
+
+<details>
+<summary><strong>Added in v2.0: Style Studio</strong></summary>
 
 **Style Studio** gives Jason and Lucia a modern wardrobe, made from the clothes already in the game.
 
@@ -64,6 +97,8 @@
 - **My Looks**: save an outfit and send it to a friend as a short code.
 - **Auto Outfits**: change by themselves for night, rain, swimming or a heist. Off until you turn it on.
 - **Dress Your Crew**: put your bodyguards, or anyone you look at, in a style.
+
+</details>
 
 <details>
 <summary><strong>Added in v1.9.1: updates from inside the menu</strong></summary>

@@ -1,4 +1,4 @@
-BluntMenu v2.0 - what the code can do on your PC (source read by searching it, 24 Dec 2026; not a line-by-line review)
+BluntMenu v2.3 - what the code can do on your PC (source read by searching it, 24 Dec 2026; not a line-by-line review)
 
 NETWORK
   Two uses, both plain HTTPS downloads through Windows (src/net.cpp):
@@ -24,6 +24,7 @@ FILES
   v1.3 adds weed_empire.ini, turf.ini, cop.ini, heists.ini, gigs.ini, modes.ini, business.ini, strains.ini, job_key.ini, low_fps.ini, pet_dog.ini, option_check.txt, and what Lua scripts save.
   v1.9 adds setup.ini, rules.ini, stats.ini, photo.ini, pin.ini (a hash of the four numbers), fix_report.txt and the "shared" folder. Nothing is sent anywhere: you send files yourself.
   v2.0 adds style.ini (your looks, favorite clothes, Auto Outfits). An outfit code is only a list of clothes with a check; a wrong one is refused.
+  v2.0.1 adds protest.ini (one spot on the map).
   Setups from other people are read as plain text with limits. They can switch options on; yours is saved first.
   Maps from other people are read as plain text with limits, never run. At the first start it copies *.ini from mods\Kerosene if there is one.
 

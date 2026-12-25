@@ -36,6 +36,7 @@
 | 💰 **Heists** | Hit stores, banks and armored trucks. Try a prison break or see how long you last in Wanted Survival. |
 | 🚓 **Day jobs** | Patrol as a cop, hunt bounties, pick up taxi fares, haul freight or run a business. |
 | 🧟 **Survival** | Start a zombie outbreak, face a kaiju or call in aliens. Experiment with portal, gravity and black hole guns. |
+| 👕 **Style** | Pick from 12 modern styles, shuffle new outfits and send your look to a friend as a code. |
 | 🎬 **Director** | Choose from **1,400+ teleport locations**. Build a set with the map editor, change the weather or stage a disaster, then frame the scene in Freecam or Director Mode. |
 
 <details>
@@ -53,9 +54,23 @@
 
 </details>
 
-## New in v1.9.1
+## New in v2.0
+
+**Style Studio** gives Jason and Lucia a modern wardrobe, made from the clothes already in the game.
+
+- **Ready-Made Outfits**: 12 styles with four finished outfits each. Streetwear, Techwear, Designer, Skater, Biker, All Black, Beach, Gym, Old Money, Night Out, Racer and Country.
+- **Outfit Generator**: shuffle a new outfit, lock the pieces you like and swap the rest.
+- **Closet Search**: find any piece by type, color, brand or name.
+- **My Looks**: save an outfit and send it to a friend as a short code.
+- **Auto Outfits**: change by themselves for night, rain, swimming or a heist. Off until you turn it on.
+- **Dress Your Crew**: put your bodyguards, or anyone you look at, in a style.
+
+<details>
+<summary><strong>Added in v1.9.1: updates from inside the menu</strong></summary>
 
 - **Update BluntMenu**: the menu tells you when a new version is out and installs it for you. Want the old one back? Use **Go Back A Version**.
+
+</details>
 
 <details>
 <summary><strong>Added in v1.9: Photo Mode, Mission Safe Mode, 27 trophies and more</strong></summary>

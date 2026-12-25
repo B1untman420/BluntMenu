@@ -1,10 +1,15 @@
-BluntMenu v1.9 - what the code can do on your PC (source read by searching it, 24 Dec 2026; not a line-by-line review)
+BluntMenu v1.9.1 - what the code can do on your PC (source read by searching it, 24 Dec 2026; not a line-by-line review)
 
 NETWORK
-  Kerosene's code had two uses, both plain HTTPS downloads through Windows (src/net.cpp):
-    - an update check at every start (git.kerosene.gg, then GitHub). REMOVED from use here: it is switched off in code.
-    - its Workshop (kerosene.gg), only after you turn it on. HIDDEN here: workshop_page=1 in settings.ini shows it.
-  So BluntMenu goes online for nothing by default. No webhooks, sockets, or web addresses other than those were found.
+  Two uses, both plain HTTPS downloads through Windows (src/net.cpp):
+    - Updates (v1.9.1, src/updates.cpp, src/updfiles.cpp). Once at every start it asks api.github.com for BluntMenu's newest release.
+      Settings > Update BluntMenu > Tell Me About Updates switches that off. Update Now, or Update By Itself if you turn it on, downloads
+      the zip from github.com. GitHub sees your internet address, as with any download, and the menu's name and version. Nothing else is sent.
+      The zip must match the size and SHA-256 GitHub lists. Only BluntMenu.asi and data files in mods\BluntMenu are written, never
+      ViceHook's files. The old ones are kept in mods\BluntMenu\update for Go Back A Version.
+      What this can't protect against: someone who gets into the GitHub account could publish a bad version.
+    - Kerosene's Workshop (kerosene.gg), only after you turn it on. HIDDEN here: workshop_page=1 in settings.ini shows it.
+  No webhooks, sockets, or web addresses other than those were found.
   ViceHook.dll 0.29.2 has its own update check, off unless you say yes to it.
 
 KEYBOARD, CLIPBOARD

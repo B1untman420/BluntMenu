@@ -1,74 +1,172 @@
-<p align="center"><img src="docs/banner.png" alt="BluntMenu" width="640"></p>
-
-<h1 align="center">BluntMenu</h1>
-
-<p align="center">A GTA 6 story-mode mod menu with heroes, jobs, heists, car tools and Lua scripts.<br><b>Offline only.</b></p>
-
 <p align="center">
-  <a href="https://github.com/B1untman420/BluntMenu/releases/latest"><b>Download</b></a> ·
-  <a href="https://discord.gg/u4nuxAuG77"><b>Discord</b></a> ·
-  <a href="docs/LUA.md"><b>Make your own Lua menu</b></a>
+  <img src="docs/banner.png" width="640" alt="BluntMenu">
 </p>
 
-## What you need
+<h1 align="center">BluntMenu for GTA 6 Story Mode</h1>
 
-- Your own copy of the game, Xbox Series version **1.0.2.1**. Other versions aren't supported.
-- A PC port that can load ViceHook mods, such as BluntPort.
+<p align="center">
+  <strong>Rob a bank. Drive the getaway car across the bay. Then clock in as a cop.</strong><br>
+  A single-player mod menu for Grand Theft Auto VI, with keyboard and controller support and updates built in.
+</p>
 
-The menu doesn't come with the game or a port.
+<p align="center">
+  <a href="https://github.com/B1untman420/BluntMenu/releases/latest"><img alt="Download the latest release" src="https://img.shields.io/badge/Download-Latest_release-A3F04B?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=19261F"></a>
+  <a href="https://github.com/B1untman420/BluntMenu/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/B1untman420/BluntMenu?style=for-the-badge&amp;label=Version&amp;color=A3F04B&amp;labelColor=19261F"></a>
+  <a href="https://discord.gg/u4nuxAuG77"><img alt="Join the BluntMenu Discord" src="https://img.shields.io/badge/Join_Discord-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white"></a>
+  <a href="docs/LUA.md"><img alt="Read the Lua guide" src="https://img.shields.io/badge/Lua_Guide-23334A?style=for-the-badge&amp;logo=lua&amp;logoColor=white"></a>
+</p>
 
-## Install
+<p align="center">
+  <a href="#gameplay">Gameplay</a> &nbsp;·&nbsp;
+  <a href="#installation">Installation</a> &nbsp;·&nbsp;
+  <a href="#updating">Updating</a> &nbsp;·&nbsp;
+  <a href="#controls">Controls</a> &nbsp;·&nbsp;
+  <a href="#lua-menus">Lua menus</a> &nbsp;·&nbsp;
+  <a href="#troubleshooting">Troubleshooting</a>
+</p>
 
-1. Download `BluntMenu-v….zip` from [Releases](https://github.com/B1untman420/BluntMenu/releases/latest). Don't use the green **Code** button: the menu isn't in there.
-2. Close the game.
-3. Open the folder your port's `.exe` is in.
-4. Copy `mods` and `xinput1_4.dll` from the zip into that folder. Say yes to replacing files.
-5. Take any other menus (`.asi` files) out of `mods`.
-6. Start the game, load into story mode, wait about 15 seconds and press **F4**.
+> **Compatibility** · BluntMenu runs on **PC** with a ViceHook-compatible port such as BluntPort. Only **Xbox Series build `1.0.2.1`** is supported. You’ll need your own game files and port: neither comes with the menu.
 
-| In the menu | Keyboard | Controller |
-|---|---|---|
-| Open or close | F4 | RB + D-pad left |
-| Move, change a value | Arrow keys | D-pad |
-| Pick | Enter | A |
-| Go back | Backspace | B |
-| Explain this option | H | |
+## Gameplay
 
-## What's in it
+| Play style | What you can do |
+| :--- | :--- |
+| 🏎️ **Getaway driver** | Repair and repaint your car, adjust its stance or tune it for drifting. Drive up walls and across water, then park it in your garage. |
+| 🦸 **Hero or villain** | Play as Spider-Man, Superman, Ghost Rider, The Flash, Thor, Iron Man, Deadpool or Black Panther. Or go bad as Venom, Joker, Green Goblin or Thanos. |
+| 💰 **Heists** | Hit stores, banks and armored trucks. Try a prison break or see how long you last in Wanted Survival. |
+| 🚓 **Day jobs** | Patrol as a cop, hunt bounties, pick up taxi fares, haul freight or run a business. |
+| 🧟 **Survival** | Start a zombie outbreak, face a kaiju or call in aliens. Experiment with portal, gravity and black hole guns. |
+| 🎬 **Director** | Choose from **1,400+ teleport locations**. Build a set with the map editor, change the weather or stage a disaster, then frame the scene in Freecam or Director Mode. |
 
-- **You:** god mode, movement, outfits, looks, animations, wanted level, cash
-- **Super heroes and villains:** Superman, Spider-Man, Ghost Rider, Thor, Iron Man, Venom, Thanos and more
-- **Cars:** repair, paint, tuning, stance, drift, drive on walls and water, your own garage
-- **Weapons:** every weapon, loadouts, portal, gravity and black hole guns
-- **Jobs and heists:** stores, banks, armored trucks, being a cop, taxi, trucking, bounties
-- **Big modes:** prison break, zombie outbreak, wanted survival, businesses to run
-- **Blunt Session:** smoke tricks, a strain collection and a weed empire
-- **World:** 1,400+ teleports, weather, disasters, aliens, a kaiju
-- **Creating:** map editor, director mode, photo mode, freecam
-- **Your way:** themes, auto rules, startup options, trophies, daily challenges, one hand mode, color blind colors
-- **Slow PC?** Low FPS Mode cuts down cars and people
+<details>
+<summary><strong>More of what’s inside</strong></summary>
 
-## New in v1.9
+- **You**: God Mode, movement, outfits, looks, animations, cash and wanted level.
+- **Weapons**: every weapon, your own loadouts, gun modes and aim assist.
+- **People**: recruit a crew, start fights, make a crowd dance, or lift the protection on people with Everyone Can Die.
+- **Challenges**: races, drifts, police escapes and treasure hunts, with your records kept.
+- **Blunt Session**: smoke tricks, a strain collection to complete and a weed empire to build.
+- **Photo Mode**: freeze the moment, fly the camera and add a frame.
+- **Your setup**: themes, menu size, Simple Mode, one-handed controls, color-blind colors, sound packs and a PIN.
+- **Hands-free**: Auto Rules, On Startup, Option Timer and Mission Safe Mode switch options on and off for you.
+- **Slower PC?** Low FPS Mode cuts down the cars and people in the world.
 
-- Welcome Setup and the **Make It Yours** page: menu size, your name, sounds, PIN, Simple Mode and sharing your setup
-- **Fix My Menu**: puts everything back to normal and saves a report
-- On Startup, Auto Rules, Option Timer and Mission Safe Mode
-- Stats, 27 trophies, daily challenges, a money goal and a session recap
-- Photo Mode, Where I Died, Key Cheat Sheet and Spin The Wheel
+</details>
 
-A lot of this is new and hasn't been fully tested in the game. Save first, and tell us what doesn't work.
+## New in v1.9.1
 
-## Something not working?
+- **Update BluntMenu**: the menu tells you when a new version is out and installs it for you. Want the old one back? Use **Go Back A Version**.
 
-- **Nothing opens:** `xinput1_4.dll` has to be beside your port's `.exe`.
-- **"Plugins reloaded: 0 unloaded, 0 loaded":** use the `ViceHook.dll` from the zip, with `BluntMenu.asi` right beside it in `mods`.
-- **An option is stuck on:** go to **Settings > Fix My Menu > Fix It**.
-- **Still stuck:** ask on [Discord](https://discord.gg/u4nuxAuG77) and send `mods\ViceHook.log`.
+<details>
+<summary><strong>Added in v1.9: Photo Mode, Mission Safe Mode, 27 trophies and more</strong></summary>
 
-Some antivirus programs flag mod menus. [SECURITY-AUDIT.txt](SECURITY-AUDIT.txt) lists what this one does on your PC.
+- **Welcome Setup** and **Make It Yours**: menu size, sounds, your name, a PIN and sharing your setup.
+- **Auto Rules**, **On Startup**, **Option Timer** and **Mission Safe Mode**.
+- **27 trophies**, daily challenges, player stats, a money goal and a session recap.
+- **Photo Mode**, **Where I Died**, **Key Cheat Sheet** and **Spin The Wheel**.
+- **Fix My Menu**: puts everything back to normal and saves a report.
 
-## Credits
+</details>
 
-BluntMenu is a modified version of [Kerosene](https://github.com/ACDevkit/Kerosene) by ACDevkit and its contributors (MIT). It runs on [ViceHook](https://github.com/0x000NULL/vicehook) and uses parts of [VISE](https://github.com/letilav0/VISE). Licenses: [LICENSE](LICENSE), [ViceHook's license](docs/ViceHook-LICENSE.txt) and [all notices](docs/THIRD-PARTY.txt).
+## Installation
 
-Not made by, connected to or approved by Rockstar Games or Take-Two Interactive. Don't use it online.
+> [!IMPORTANT]
+> Many of the newer features haven’t been fully tested in the game. Make a separate story save first, and never use BluntMenu in online play.
+
+1. Open the [**latest release**](https://github.com/B1untman420/BluntMenu/releases/latest) and download the **`BluntMenu-v….zip`** under **Assets**. Skip the *Source code* archives and the green *Code* button: the menu isn’t in them.
+2. Close the game and open the folder with your PC port’s `.exe`. Back up any `mods` folder and `xinput1_4.dll` already there.
+3. Extract the ZIP. Copy its **`mods` folder** and **`xinput1_4.dll`** next to the port’s **`.exe`**, and say yes to replacing files. Move other mod menus (`.asi` files) out of `mods`.
+4. Load **Story Mode** and wait about **15 seconds**. Press <kbd>F4</kbd>, or hold <kbd>RB</kbd> and tap <kbd>D-pad Left</kbd>.
+
+It should look like this:
+
+```text
+Your port's folder
+├── the port's .exe
+├── xinput1_4.dll
+└── mods
+    ├── ViceHook.dll
+    ├── BluntMenu.asi
+    └── BluntMenu
+```
+
+**First run** · Highlight an option and press <kbd>H</kbd> to see what it does. Try changing the weather and taking a shot in Photo Mode.
+
+## Updating
+
+**On v1.9.1 or newer**, open **Settings → Update BluntMenu → Update Now**, then restart the game. Your saved settings, outfits and garage stay.
+
+**On v1.9 or older**, install the latest release by hand once. After that, the menu can do it.
+
+| Option | What it does |
+| :--- | :--- |
+| **Tell Me About Updates** | Checks GitHub once each time the game starts. On by default. |
+| **Update By Itself** | Installs new versions without asking. Off by default. |
+| **Go Back A Version** | Puts back the version from before the last update. |
+
+Each download is checked against the file listed on GitHub before anything is replaced. With **Tell Me About Updates** off, the menu doesn’t go online by itself.
+
+## Controls
+
+| Action | Keyboard | Controller |
+| :--- | :--- | :--- |
+| Open or close | <kbd>F4</kbd> | <kbd>RB</kbd> + <kbd>D-pad Left</kbd> |
+| Move or adjust a value | Arrow keys | D-pad |
+| Select | <kbd>Enter</kbd> | <kbd>A</kbd> |
+| Go back | <kbd>Backspace</kbd> | <kbd>B</kbd> |
+| Explain an option | <kbd>H</kbd> | — |
+
+## Lua menus
+
+Open **Lua Menus** and run **Hello Menu** to try the example controls. You can edit a script and reload it while the game is running.
+
+<details>
+<summary><strong>Build a Lua menu to switch between morning and evening</strong></summary>
+
+Save the following as `mods\BluntMenu\lua\Photo Shoot.lua`. In **Lua Menus**, select **Reload Scripts**, then open **Photo Shoot** and choose **Morning** or **Evening**.
+
+```lua
+-- name: Photo Shoot
+-- api: 1
+
+local menu = blunt.menu("Photo Shoot", "Pick the time for your next shot.")
+
+menu:button("Morning", "Set the clock to 7:00 AM.", function()
+    blunt.world.setTime(7, 0)
+end)
+
+menu:button("Evening", "Set the clock to 6:30 PM.", function()
+    blunt.world.setTime(18, 30)
+end)
+```
+
+Stopping the script leaves the in-game clock at its new time.
+
+</details>
+
+[Read the Lua guide](docs/LUA.md) to add switches, timers, custom controls and more. Only run scripts you trust.
+
+## Troubleshooting
+
+| What happened? | What to check |
+| :--- | :--- |
+| **F4 does nothing** | Confirm build `1.0.2.1`, check that `xinput1_4.dll` sits beside the port’s `.exe`, and wait 15 seconds after Story Mode loads. |
+| **`Plugins reloaded: 0 unloaded, 0 loaded`** | Inside `mods`, place `ViceHook.dll` from the release ZIP next to `BluntMenu.asi`. |
+| **An option is stuck on** | Open **Settings → Fix My Menu → Fix It**. This turns everything off, puts the game back to normal and saves a report. |
+| **An update won’t install** | Restart the game and try again. If it still fails, install the latest release by hand. |
+| **A Lua script says “Stopped”** | Read the file name, line number and reason in the script description. Correct the file and select **Reload Scripts**. |
+| **My antivirus flagged a file** | Pause installation. Review the [project’s security notes](SECURITY-AUDIT.txt) and the detection details before deciding whether to proceed. |
+
+**Still stuck?** [Join Discord](https://discord.gg/u4nuxAuG77) or [open an issue](https://github.com/B1untman420/BluntMenu/issues). Include the menu version, game build, what you tried and what happened. Remove personal information from any excerpt of `mods\ViceHook.log` before sharing it.
+
+## Credits and licenses
+
+BluntMenu is a modified version of [Kerosene](https://github.com/ACDevkit/Kerosene) by ACDevkit and its contributors, released under the MIT License. It runs on [ViceHook](https://github.com/0x000NULL/vicehook) and uses parts of [VISE](https://github.com/letilav0/VISE).
+
+[MIT license](LICENSE) · [ViceHook license](docs/ViceHook-LICENSE.txt) · [Third-party notices](docs/THIRD-PARTY.txt)
+
+BluntMenu is an unofficial project. Rockstar Games and Take-Two Interactive have no affiliation with it and have not endorsed it.
+
+<p align="center">
+  <strong>Enjoying BluntMenu?</strong> Star the repository or share your best Photo Mode shot on <a href="https://discord.gg/u4nuxAuG77">Discord</a>.
+</p>

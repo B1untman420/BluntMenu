@@ -54,8 +54,10 @@
 
 </details>
 
-## New in v2.6
+## New in v2.6.1
 
+- **Fixed: Black Hole, Shrink and Growth Gun.** The black hole pulls in what is near it, not only what is near you, and you can see it. Shrink and Growth really resize people now. Animals and vehicles still turn into small or huge ones, because the game can't resize them. A near miss counts, and the menu says so when it can't be done.
+- **Fixed in v2.6.1: heroes could end up without clothes.** Each costume piece now goes on by itself, your clothes only come off when the new ones are ready, and yours are put back after.
 - **Portals** (Weapons > Gun Lab > Portals, also in Fun & Chaos). Shoot one portal, then the other, on walls, floors and ceilings. Go in one and you come out of the other.
 - **You see the other side** in each portal, and the view shifts as you move. It's a picture taken when you open the portal, so people in it don't move. The screen stands still for a moment while it's taken. **See The Other Side** switches it off.
 - **Keep Your Speed**: fall into one and you fly out of the other just as fast, and land on your feet.

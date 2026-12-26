@@ -1,4 +1,4 @@
-BluntMenu v2.3 - what the code can do on your PC (source read by searching it, 24 Dec 2026; not a line-by-line review)
+BluntMenu v2.6 - what the code can do on your PC (source read by searching it, 25 Dec 2026; not a line-by-line review)
 
 NETWORK
   Two uses, both plain HTTPS downloads through Windows (src/net.cpp):
@@ -15,6 +15,11 @@ NETWORK
 KEYBOARD, CLIPBOARD
   Keys are read to run the menu and its text boxes. The clipboard is read when you paste into a text box and written when you
   copy from one. No code was found that saves or sends keys.
+
+SCREEN PICTURES (v2.6, src/portals.cpp)
+  Opening a portal with See The Other Side on takes one or two pictures of the game through ViceHook. They are written to
+  mods\BluntMenu\cache, read, and deleted. If ViceHook can't, the part of the screen the game's window covers is read into memory, only
+  while the game is the window in front; anything lying on top of the game would be in it. Nothing is kept or sent.
 
 PROGRAMS, REGISTRY
   ShellExecute opens the theme and exports folders in Explorer. The one registry write (src/wine.cpp) is for Linux (Wine).

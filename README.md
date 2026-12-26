@@ -54,9 +54,41 @@
 
 </details>
 
-## New in v2.3
+## New in v2.6
+
+- **Portals** (Weapons > Gun Lab > Portals, also in Fun & Chaos). Shoot one portal, then the other, on walls, floors and ceilings. Go in one and you come out of the other.
+- **You see the other side** in each portal, and the view shifts as you move. It's a picture taken when you open the portal, so people in it don't move. The screen stands still for a moment while it's taken. **See The Other Side** switches it off.
+- **Keep Your Speed**: fall into one and you fly out of the other just as fast, and land on your feet.
+- People, cars and bullets go through too. Sizes up to one for cars, four color pairs, and keys to open them without a gun.
+
+<details>
+<summary><strong>New in v2.5</strong></summary>
+
+- **Each hero stands their own way.** Wolverine crouches with his claws out, Captain America keeps his guard up, Homelander folds his arms, Doctor Strange circles his hands, Thor lets the hammer hang. Picking a hero plays an entrance: a hard landing, a roar, a call for lightning.
+- **Hero Gear.** Blades out of Wolverine's knuckles, two knives for Deadpool, a pitchfork for Aquaman. They're the game's own objects, put away while you hold a weapon.
+- **Homemade Cape** (off until you pick one). The game has no capes, so it's a beach towel or a table cloth on the back. It's stiff.
+- **Costumes change in one go** instead of piece by piece, and straight from one hero to the next.
+- Your own clothes are checked after the costume comes off, and anything missing is put on again.
+- Thor's hammer is a short one now. Run Speed no longer slows heroes down in the air.
+
+</details>
+
+<details>
+<summary><strong>New in v2.4</strong></summary>
+
+- **Heroes move now** (Super Heroes): arms, legs, back and head go with what the hero does. Superman flies with a fist ahead, Spider-Man hangs from his web by one hand and tucks his legs, Iron Man pushes with his palms, Batman glides with his arms wide. Punches, throws, claws, claps, blasts, the snap and hard landings have their own moves. **Hero Animations** switches it off.
+- **Hero Costumes**: clothes that go with each hero, for him and for her, from the game's own wardrobe. The game has no real hero suits. Your own clothes go back on after.
+- **Hero Size**: Hulk, Venom and Thanos are bigger than you, and Mr. Fantastic's arm stretches.
+- Mjolnir sits in the hand and the shield on the arm. Webs, blasts and heat vision come from the hands and the eyes.
+
+</details>
+
+<details>
+<summary><strong>New in v2.3</strong></summary>
 
 - **Car Guns** now use the game's own gun models: the attack helicopter's guns and pods, the Rhino tank's turret, the APC's and the army truck's. **Gun Model** picks one, or leaves it to the gun you chose. The jet's own cannon is part of its body, so the Jet Cannon wears the attack helicopter's guns. If a model can't be taken off its vehicle, the old tubes are used.
+
+</details>
 
 <details>
 <summary><strong>New in v2.2</strong></summary>

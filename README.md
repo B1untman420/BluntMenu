@@ -10,6 +10,8 @@
 </p>
 
 <p align="center">
+  <a href="https://youtu.be/ySX8TN8IYgA"><img alt="Watch The YouTube Video" src="https://img.shields.io/badge/Watch_on_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>  
+  <a href="https://youtu.be/ySX8TN8IYgA"><img alt="YouTube views" src="https://img.shields.io/youtube/views/ySX8TN8IYgA?style=for-the-badge&logo=youtube&logoColor=white&label=Watch&labelColor=FF0000"></a>
   <a href="https://github.com/B1untman420/BluntMenu/releases/latest"><img alt="Download the latest release" src="https://img.shields.io/badge/Download-Latest_release-A3F04B?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=19261F"></a>
   <a href="https://github.com/B1untman420/BluntMenu/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/B1untman420/BluntMenu?style=for-the-badge&amp;label=Version&amp;color=A3F04B&amp;labelColor=19261F"></a>
   <a href="https://discord.gg/u4nuxAuG77"><img alt="Join the BluntMenu Discord" src="https://img.shields.io/badge/Join_Discord-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white"></a>

@@ -18,11 +18,16 @@
 
 <p align="center">
   <a href="#gameplay">Gameplay</a> &nbsp;·&nbsp;
+  <a href="#kill-anyone">Kill anyone</a> &nbsp;·&nbsp;
   <a href="#installation">Installation</a> &nbsp;·&nbsp;
   <a href="#updating">Updating</a> &nbsp;·&nbsp;
   <a href="#controls">Controls</a> &nbsp;·&nbsp;
   <a href="#lua-menus">Lua menus</a> &nbsp;·&nbsp;
   <a href="#troubleshooting">Troubleshooting</a>
+</p>
+
+<p align="center">
+  <img src="docs/img/demo.gif" width="800" alt="BluntMenu opening for the first time, then Everyone Can Die being switched on">
 </p>
 
 > **Compatibility** · BluntMenu runs on **PC** with a ViceHook-compatible port such as BluntPort. Only **Xbox Series build `1.0.2.1`** is supported. You’ll need your own game files and port: neither comes with the menu.
@@ -39,6 +44,14 @@
 | 👕 **Style** | Pick from 12 modern styles, shuffle new outfits and send your look to a friend as a code. |
 | 🎬 **Director** | Choose from **1,400+ teleport locations**. Build a set with the map editor, change the weather or stage a disaster, then frame the scene in Freecam or Director Mode. |
 
+<p align="center">
+  <img src="docs/img/main-menu.png" width="800" alt="The Style Studio, Main Menu and Heists pages">
+  <br><br>
+  <img src="docs/img/powers.png" width="800" alt="The Super Heroes, Gun Lab and Car Guns pages">
+  <br>
+  <sub>Pictures and GIF drawn from the menu’s own pages, not captured in the game.</sub>
+</p>
+
 <details>
 <summary><strong>More of what’s inside</strong></summary>
 
@@ -53,6 +66,20 @@
 - **Slower PC?** Low FPS Mode cuts down the cars and people in the world.
 
 </details>
+
+## Kill anyone
+
+<p align="center">
+  <img src="docs/img/kill-anyone.png" width="800" alt="The Everyone Can Die page with three steps">
+</p>
+
+The game protects some people from you. **People → Everyone Can Die** lifts that, so protesters, shopkeepers and story characters can be killed too.
+
+- **Make Every Shot Count** hurts them even when the game ignores the hit.
+- **Find A Protest** labels protesters as you drive around, and **Go To The Last Protest** takes you back.
+- **Find Protected People** labels everyone nearby the game is protecting.
+
+It’s still experimental. Killing story people on a mission can fail it, so keep a separate save.
 
 ## New in v2.6.2
 
@@ -178,7 +205,15 @@ Your port's folder
     └── BluntMenu
 ```
 
-**First run** · Highlight an option and press <kbd>H</kbd> to see what it does. Try changing the weather and taking a shot in Photo Mode.
+### First launch
+
+<p align="center">
+  <img src="docs/img/first-launch.png" width="800" alt="The splash picture and the Welcome Setup page">
+</p>
+
+The first time you open the menu, the logo spins and **Welcome Setup** opens. Pick your theme, menu size and how fast your PC is, then press **All Done**. You’ll find it again under **Make It Yours**.
+
+**Try this first** · Highlight an option and press <kbd>H</kbd> to see what it does. Try changing the weather and taking a shot in Photo Mode.
 
 ## Updating
 

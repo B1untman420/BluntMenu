@@ -54,8 +54,12 @@
 
 </details>
 
-## New in v2.6.1
+## New in v2.6.2
 
+- **Fixed in v2.6.2: the body showed through a hero's pants.** The whole look is built again after each costume change, so the game hides the body under the clothes.
+- **Fixed in v2.6.2: the Shrink and Growth Guns** no longer say a car or person belongs to a mission. Only cars and animals a running mission needs are refused.
+- **Fixed in v2.6.2: the Grapple Gun** hooks cars and people again.
+- **Fixed in v2.6.2: black holes take cars and people.** The gun's and the Sandbox one pull them in and swallow them. New switch in the Gun Lab: Black Hole Swallows.
 - **Fixed: Black Hole, Shrink and Growth Gun.** The black hole pulls in what is near it, not only what is near you, and you can see it. Shrink and Growth really resize people now. Animals and vehicles still turn into small or huge ones, because the game can't resize them. A near miss counts, and the menu says so when it can't be done.
 - **Fixed in v2.6.1: heroes could end up without clothes.** Each costume piece now goes on by itself, your clothes only come off when the new ones are ready, and yours are put back after.
 - **Portals** (Weapons > Gun Lab > Portals, also in Fun & Chaos). Shoot one portal, then the other, on walls, floors and ceilings. Go in one and you come out of the other.

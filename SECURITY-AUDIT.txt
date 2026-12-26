@@ -1,4 +1,4 @@
-BluntMenu v2.6.1 - what the code can do on your PC (source read by searching it, 25 Dec 2026; not a line-by-line review)
+BluntMenu v2.6.2 - what the code can do on your PC (source read by searching it, 25 Dec 2026; not a line-by-line review)
 
 NETWORK
   Two uses, both plain HTTPS downloads through Windows (src/net.cpp):

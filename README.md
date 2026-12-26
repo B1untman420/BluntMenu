@@ -81,8 +81,9 @@ The game protects some people from you. **People → Everyone Can Die** lifts th
 
 It’s still experimental. Killing story people on a mission can fail it, so keep a separate save.
 
-## New in v2.6.2
+## New in v2.6.3
 
+- **Fixed in v2.6.3: powers, portals, jobs and chaos skipped most cars and people.** They used the same check that made the Shrink Gun say "belongs to a mission". What a running mission needs is still left alone, and so are Jason and Lucia.
 - **Fixed in v2.6.2: the body showed through a hero's pants.** The whole look is built again after each costume change, so the game hides the body under the clothes.
 - **Fixed in v2.6.2: the Shrink and Growth Guns** no longer say a car or person belongs to a mission. Only cars and animals a running mission needs are refused.
 - **Fixed in v2.6.2: the Grapple Gun** hooks cars and people again.

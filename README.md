@@ -82,7 +82,50 @@ The game protects some people from you. **People → Everyone Can Die** lifts th
 
 It’s still experimental. Killing story people on a mission can fail it, so keep a separate save.
 
-## New in v2.6.3
+## New in v2.6.4
+
+Twenty new things. **What’s New** on the Main Menu has a link to each one.
+
+<p align="center"><img src="docs/img/new.png" width="900" alt="Hacker Mode, the What's New page and the 420 Festival page"></p>
+
+| On the road | |
+| :--- | :--- |
+| 🚂 **Drive The Train** | Get in the cab of the nearest train or metro. There’s a whistle, and **No Brakes** does what it says. |
+| 📞 **Call My Car** | Your last car drives itself to you: careful, fast or crazy. |
+| 🌈 **Underglow** | Any color, rainbow or pulsing, on the ground under your car. |
+| 🥁 **Beat Sync** | Underglow and hydraulics move to the music. |
+| 🎵 **My Music** | Your own songs in your car. Put them in `mods\BluntMenu\music`. |
+| 🏁 **Street Takeover** | Donuts in a ring of people. Get away when the cops break it up and you’re paid for your respect. |
+
+| Mayhem | |
+| :--- | :--- |
+| 🧽 **Erase Gun** | Shoot a tree, a wall, a car or a person and it’s gone. **Put Everything Back** restores the map. |
+| 🔥 **Gas Trail** | Pour a line of gas, light one end and watch it run. |
+| 🚁 **SWAT Drop** | Your own team ropes down from a helicopter and fights for you. |
+| 🧟 **Raise The Dead** | People you killed get up and fight for you. |
+| 💻 **Hacker Mode** | Aim at a car, phone, light, door or machine and take it over. |
+| 🕶️ **Matrix Dodge** | Time slows down when somebody shoots at you, and the bullets miss. |
+| 🐊 **Ride Any Animal** | Gators, sharks, bears and more. |
+
+| Show and style | |
+| :--- | :--- |
+| 📺 **Florida Man Mode** | Random people do insane things near you, with a news banner on screen. |
+| 📱 **Go Viral** | People film your stunts. You earn followers, and sponsors pay you. |
+| 🌿 **420 Festival** | A stage, a DJ, lasers, smoke and a dancing crowd, wherever you are. |
+| 🚶 **Walk Styles** | Gangster, drunk, injured, robot and more. |
+| 🎥 **Camera Lab** | Camera distance and angle, and a top-down view like the first GTA. |
+| 🎨 **Spray Paint** | Put any picture on a wall. Your own go in `mods\BluntMenu\sprays`. |
+| 💾 **Save States** | Your spot, car, guns, clothes and time, back in one press. Eight slots that survive a restart. |
+
+| Also new | |
+| :--- | :--- |
+| 💬 **Join Our Discord** | The first time you open the menu it asks, once: **Join** or **Fuck Off**. It’s in Settings if you change your mind. |
+| 🖥️ **Fixed on 1440p and 4K** | Panels, labels and switches stayed small while their text grew, so words ran over the edges. |
+
+> **Still experimental:** Drive The Train, Erase Gun, Gas Trail, Walk Styles and SWAT Drop use parts of the game the menu never used before. If one of them does nothing for you, tell us on [Discord](https://discord.gg/u4nuxAuG77).
+
+<details>
+<summary><strong>New in v2.6</strong></summary>
 
 - **Fixed in v2.6.3: powers, portals, jobs and chaos skipped most cars and people.** They used the same check that made the Shrink Gun say "belongs to a mission". What a running mission needs is still left alone, and so are Jason and Lucia.
 - **Fixed in v2.6.2: the body showed through a hero's pants.** The whole look is built again after each costume change, so the game hides the body under the clothes.
@@ -95,6 +138,8 @@ It’s still experimental. Killing story people on a mission can fail it, so kee
 - **You see the other side** in each portal, and the view shifts as you move. It's a picture taken when you open the portal, so people in it don't move. The screen stands still for a moment while it's taken. **See The Other Side** switches it off.
 - **Keep Your Speed**: fall into one and you fly out of the other just as fast, and land on your feet.
 - People, cars and bullets go through too. Sizes up to one for cars, four color pairs, and keys to open them without a gun.
+
+</details>
 
 <details>
 <summary><strong>New in v2.5</strong></summary>
@@ -210,10 +255,10 @@ Your port's folder
 ### First launch
 
 <p align="center">
-  <img src="docs/img/first-launch.png" width="800" alt="The splash picture and the Welcome Setup page">
+  <img src="docs/img/first-launch.png" width="800" alt="The Discord invite and the Welcome Setup page">
 </p>
 
-The first time you open the menu, the logo spins and **Welcome Setup** opens. Pick your theme, menu size and how fast your PC is, then press **All Done**. You’ll find it again under **Make It Yours**.
+The first time you open the menu, the logo spins and it asks if you want to join our Discord: pick **Join** (it opens in your browser) or **Fuck Off**. It only asks once. Then comes **Welcome Setup**: pick your theme, menu size and how fast your PC is, then press **All Done**. You’ll find it again under **Make It Yours**.
 
 **Try this first** · Highlight an option and press <kbd>H</kbd> to see what it does. Try changing the weather and taking a shot in Photo Mode.
 

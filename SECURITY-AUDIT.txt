@@ -1,4 +1,4 @@
-BluntMenu v2.6.3 - what the code can do on your PC (source read by searching it, 25 Dec 2026; not a line-by-line review)
+BluntMenu v2.6.4 - what the code can do on your PC (source read by searching it, 26 Dec 2026; not a line-by-line review)
 
 NETWORK
   Two uses, both plain HTTPS downloads through Windows (src/net.cpp):
@@ -22,7 +22,9 @@ SCREEN PICTURES (v2.6, src/portals.cpp)
   while the game is the window in front; anything lying on top of the game would be in it. Nothing is kept or sent.
 
 PROGRAMS, REGISTRY
-  ShellExecute opens the theme and exports folders in Explorer. The one registry write (src/wine.cpp) is for Linux (Wine).
+  ShellExecute opens the theme, exports, music and sprays folders in Explorer.
+  v2.6.4 also opens one web page, https://discord.gg/u4nuxAuG77, in your own browser, only when you press Join or Settings > Join Our Discord.
+  If Windows won't open it, the link is put on the clipboard. The menu itself sends nothing there. The one registry write (src/wine.cpp) is for Linux (Wine).
 
 FILES
   Writes in mods\BluntMenu. v1.2 adds presets, profiles, maps, challenge courses and records there.
@@ -30,6 +32,10 @@ FILES
   v1.9 adds setup.ini, rules.ini, stats.ini, photo.ini, pin.ini (a hash of the four numbers), fix_report.txt and the "shared" folder. Nothing is sent anywhere: you send files yourself.
   v2.0 adds style.ini (your looks, favorite clothes, Auto Outfits). An outfit code is only a list of clothes with a check; a wrong one is refused.
   v2.0.1 adds protest.ini (one spot on the map).
+  setup.ini also remembers that the Discord question was answered (discord=1, the same for either answer).
+  v2.6.4 adds save_states.ini, viral.ini, camera_lab.ini, sprays.ini, the folders music and sprays (your own files, only read), and in cache
+  train_horn.wav and my_music_1.wav / my_music_2.wav (the rest of a song you paused).
+  Songs are decoded by Windows (Media Foundation), pictures by Windows (WIC). Neither is sent anywhere.
   Setups from other people are read as plain text with limits. They can switch options on; yours is saved first.
   Maps from other people are read as plain text with limits, never run. At the first start it copies *.ini from mods\Kerosene if there is one.
 

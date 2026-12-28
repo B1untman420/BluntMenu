@@ -82,6 +82,37 @@ The game protects some people from you. **People → Everyone Can Die** lifts th
 
 It’s still experimental. Killing story people on a mission can fail it, so keep a separate save.
 
+## New in v2.6.6
+
+**The repair update.** Every page of the menu was gone through, and about 200 things that didn’t do what they said are fixed. Coming from v2.6.4, you also get the new Wall Driving and Water Driving from v2.6.5.
+
+The fixes you’ll notice most:
+
+| | |
+| :--- | :--- |
+| 🦸 **Super Heroes** | Thor’s hammer, The Flash, Captain America and Aquaman hit everyone in their way. Spider-Man climbs any wall with Space and keeps swinging off the street. On a pad, press the right stick for the F powers. |
+| 🔫 **Guns** | Gun Lab, Crazy Guns and Impact Effect count every single shot. The Portal Gun works indoors, and the Grapple Gun pulls people too. |
+| 🚗 **Vehicles** | Burnout, Alarm and Pop All Tires work. Drift Mode steers the right way in every direction, and Cruise Control holds its speed at a low frame rate. |
+| 🌍 **World** | Blackout is really dark, Gravity really changes, Riot Mode hands out real weapons, and the whole SWAT team lands. |
+| 🏁 **Races and jobs** | Opponents drive. The derby and deliveries can be won, and police chases no longer end at the first scratch. |
+| 📋 **The menu** | Your PIN and Simple Mode are kept after a restart. **Turn Everything Off** really turns everything off, and My Stats opens all of its pages again. |
+
+**After you update:** set your PIN once more, and pick your Gravity again, because it starts on Normal. The two switches that should hide the game’s HUD are gone. The game has no way to do that.
+
+> **Tested outside the game only.** If something still acts up for you, tell us on [Discord](https://discord.gg/u4nuxAuG77).
+
+## New in v2.6.5
+
+**Wall Driving and Water Driving are made new.** The old ones were broken: cars flipped on walls and sank on water. Both are in **Vehicle > Car Lab**.
+
+| | |
+| :--- | :--- |
+| 🧗 **Wall Driving** | Drive at a tall wall on the gas and you go up it, over ledges, round corners, along ceilings and onto the roof. Drive off the top and the car lands on its wheels. Space, or RB on a pad, lets go. |
+| 🎥 **Wall Camera** | New. Stays behind the car while it’s on a wall. Switch it off to keep the game’s own. |
+| 🌊 **Water Driving** | Off the beach, across the sea and back onto land. Stop out there and the car stays up. |
+
+> **Still experimental:** both were tested outside the game only. If one of them acts up for you, tell us on [Discord](https://discord.gg/u4nuxAuG77).
+
 ## New in v2.6.4
 
 Twenty new things. **What’s New** on the Main Menu has a link to each one.

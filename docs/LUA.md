@@ -188,7 +188,7 @@ A thing you keep can disappear: the game cleans up. Every call on a thing that's
 | `thing:exists()`, `thing:kind()` | is it still there; `"ped"`, `"vehicle"` or `"object"` |
 | `thing:position()`, `thing:setPosition(x, y, z)` | |
 | `thing:heading()`, `thing:setHeading(degrees)` | |
-| `thing:velocity()`, `thing:setVelocity(x, y, z)` | 150 m/s at most |
+| `thing:velocity()`, `thing:setVelocity(x, y, z)` | 150 m/s at most; somebody on their feet is thrown that way |
 | `thing:speed()` | |
 | `thing:freeze(on)` | holds it where it is |
 | `thing:setAlpha(0 to 255)` | see-through to solid |
@@ -257,7 +257,7 @@ A colour is `"#RRGGBB"`, or `"#RRGGBBAA"` with how solid it is at the end. A scr
 Both take the English page title and label as the menu shows them, and return false if there is no such option:
 
 ```lua
-blunt.option.set("Health & Abilities", "God Mode", true)
+blunt.option.set("Self", "God Mode", true)
 ```
 
 These options stay as you leave them when your script stops; put them back in `blunt.onStop` if you want that. Options that

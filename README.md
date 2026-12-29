@@ -14,7 +14,7 @@
   <a href="https://github.com/B1untman420/BluntMenu/releases/latest"><img alt="Download the latest release" src="https://img.shields.io/badge/Download-Latest_release-A3F04B?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=19261F"></a>
   <a href="https://github.com/B1untman420/BluntMenu/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/B1untman420/BluntMenu?style=for-the-badge&amp;label=Version&amp;color=A3F04B&amp;labelColor=19261F"></a>
   <a href="https://discord.gg/u4nuxAuG77"><img alt="Join the BluntMenu Discord" src="https://img.shields.io/badge/Join_Discord-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white"></a>
-  <a href="docs/LUA.md"><img alt="Read the Lua guide" src="https://img.shields.io/badge/Lua_Guide-23334A?style=for-the-badge&amp;logo=lua&amp;logoColor=white"></a>
+  <a href="https://b1untman420.github.io/BluntMenu/lua-pc.html"><img alt="Read the Lua guide" src="https://img.shields.io/badge/Lua_Guide-23334A?style=for-the-badge&amp;logo=lua&amp;logoColor=white"></a>
 </p>
 
 <p align="center">
@@ -81,6 +81,36 @@ The game protects some people from you. **People → Everyone Can Die** lifts th
 - **Find Protected People** labels everyone nearby the game is protecting.
 
 It’s still experimental. Killing story people on a mission can fail it, so keep a separate save.
+
+## New in v2.6.9
+
+Six new things. They still need testing in the real game, so tell us on Discord when one does nothing.
+
+- **Skip & Replay** (Missions): skip a mission you're stuck on, play a done one again, or go to where one starts.
+  **Make a save of your own first, in another slot.** A skip changes your story and can't be undone. Both need two presses, and neither works while you're on a mission.
+- **Chaos Mode** (Fun & Chaos > More Chaos): every few seconds something happens near you: explosions, fire, lightning, flying cars, dead engines or slow motion. Never right on you.
+- **Laser Sight** (Weapons > Bullets & Gun Modes): a dot and a beam in eight colors while you aim.
+- **Flamethrower** (same page): on foot, hold fire. People and cars catch fire, up to 12 m away.
+- **Hunger & Thirst** (Self): two meters that run empty. Eat and drink from your inventory to fill them. Starving hurts, but it never kills you.
+- **Radio** (Vehicle): pick any station and any song on it, skip songs, keep the music on when you get out, or put every car around you on your station.
+
+## New in v2.6.8
+
+**Rapid Fire.** The gun in your hands shoots up to 10x as fast. Find it in **Weapons > Bullets & Gun Modes**.
+
+- **Pistols keep firing** while you hold the trigger. **Hold to Shoot** turns that part off.
+- **Pick your speed**, from 1.5x to 10x. Turn on No Reload too and it never stops.
+- **Good to know**: pump and bolt guns still need their pump or bolt between shots, others with the same gun shoot faster too while you hold it, and a low FPS limits the speed.
+
+## New in v2.6.7
+
+**The menu now looks like the pictures on this page.**
+
+- **Gold graffiti titles** on every page, instead of plain text.
+- **Green arrows and counters**, no extra lines, and a darker background that is easier to read over a bright street.
+- **The Lua guide is a web page now**: [read it here](https://b1untman420.github.io/BluntMenu/lua-pc.html).
+
+If you use a theme of your own, it looks the same as before.
 
 ## New in v2.6.6
 
@@ -345,7 +375,7 @@ Stopping the script leaves the in-game clock at its new time.
 
 </details>
 
-[Read the Lua guide](docs/LUA.md) to add switches, timers, custom controls and more. Only run scripts you trust.
+[Read the Lua guide](https://b1untman420.github.io/BluntMenu/lua-pc.html) (or [as a plain file](docs/LUA.md)) to add switches, timers, custom controls and more. Only run scripts you trust.
 
 ## Troubleshooting
 

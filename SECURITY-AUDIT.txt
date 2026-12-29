@@ -1,4 +1,4 @@
-BluntMenu v2.6.6 - what the code can do on your PC (source read by searching it, 27 Dec 2026; not a line-by-line review)
+BluntMenu v2.6.9 - what the code can do on your PC (source read by searching it, 27 Dec 2026; not a line-by-line review)
 
 NETWORK
   Two uses, both plain HTTPS downloads through Windows (src/net.cpp):
@@ -47,6 +47,8 @@ LUA MENUS (v1.3)
 
 GAME MEMORY
   It changes the running game's memory (that is how a mod menu works), checked for build 1.0.2.1.
+  v2.6.9: Skip & Replay marks a mission done or not done in the running game (only after you press twice). Your save changes when the
+  game saves, so make one of your own first. Radio only reads the game's stations and songs. Nothing new uses the network or writes files.
 
 DOWNLOADED PARTS
   ViceHook.dll and xinput1_4.dll: the official 0.29.2 release, checked against the release's SHA-256.

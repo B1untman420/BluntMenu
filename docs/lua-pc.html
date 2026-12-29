@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BluntMenu Lua Menus (PC)</title>
+<style>
+  :root {
+    --accent: #7ED321; --accent-dim: #0E3B12; --bg: #050D06; --panel: #0b1a0d;
+    --panel-2: #10240f; --text: #F2FFE8; --muted: #9fc98a; --border: #244a1c;
+    --code-bg: #0a1708; --code-text: #c9f29a;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.65 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 940px; margin: 0 auto; padding: 0 22px 90px; }
+  header.hero {
+    background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dim) 70%, var(--bg) 100%);
+    color: #061007; padding: 46px 22px 40px; margin-bottom: 8px;
+    border-bottom: 2px solid var(--accent);
+  }
+  header.hero .inner { max-width: 940px; margin: 0 auto; }
+  header.hero h1 { margin: 0; font-size: 2.3rem; letter-spacing: -0.5px; }
+  header.hero p { margin: 10px 0 0; font-size: 1.05rem; max-width: 70ch; color: #0a1a08; }
+  .badges { margin-top: 18px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .badges a {
+    text-decoration: none; font-weight: 600; font-size: .85rem; padding: 6px 14px;
+    border-radius: 999px; border: 1.5px solid #0a1a08; color: #0a1a08;
+  }
+  .badges a.active { background: #061007; color: var(--accent); border-color: #061007; }
+  h2 {
+    margin: 2.4em 0 .7em; padding-bottom: .3em; font-size: 1.55rem;
+    border-bottom: 1px solid var(--border); color: var(--accent);
+  }
+  h3 { margin: 1.8em 0 .5em; font-size: 1.18rem; color: var(--accent); }
+  a { color: var(--accent); }
+  a:hover { color: #a6f05a; }
+  ul, ol { padding-left: 1.4em; }
+  li { margin: .3em 0; }
+  p > code, li > code, td > code, th > code {
+    background: var(--code-bg); color: var(--code-text); padding: .12em .42em;
+    border-radius: 5px; border: 1px solid var(--border); font-size: .9em;
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  }
+  pre {
+    background: var(--code-bg); border: 1px solid var(--border); border-left: 3px solid var(--accent);
+    border-radius: 8px; padding: 16px 18px; overflow-x: auto; margin: 1.1em 0;
+  }
+  pre code {
+    background: none; border: 0; padding: 0; color: var(--code-text);
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: .9rem; line-height: 1.5;
+  }
+  table {
+    width: 100%; border-collapse: collapse; margin: 1.1em 0; font-size: .95rem;
+    background: var(--panel); border: 1px solid var(--border); border-radius: 8px; overflow: hidden;
+  }
+  th, td { text-align: left; padding: 9px 13px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { background: var(--panel-2); color: var(--accent); font-weight: 600; }
+  tr:last-child td { border-bottom: 0; }
+  tbody tr:hover { background: #0c1f0b; }
+  blockquote {
+    margin: 1.1em 0; padding: 12px 18px; background: var(--panel);
+    border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; color: var(--text);
+  }
+  .toc { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 6px 4px; }
+  .toc ul { columns: 2; }
+  footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: .85rem; }
+  .wide { overflow-x: auto; margin: 1.1em 0; }
+  .wide table { margin: 0; }
+  @media (max-width: 620px) { .toc ul { columns: 1; } header.hero h1 { font-size: 1.8rem; }
+    header.hero { background: linear-gradient(160deg, var(--accent) 55%, #4f8f18 100%); } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="inner">
+    <h1>Lua Menus</h1>
+    <p>Make your own BluntMenu menus in Lua on PC &mdash; buttons, switches, spawns, drawing. No compiler, no restart.</p>
+    <div class="badges">
+      <a href="lua-pc.html" class="active">PC version</a>
+      <a href="https://github.com/B1untman420/BluntMenu">BluntMenu on GitHub</a>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+<h1 id="lua-menus">Lua Menus</h1>
+<p>Make your own BluntMenu menus in Lua: buttons, switches, spawns, drawing on the screen. No compiler, no restart. This is the manual for <strong>Lua API 1</strong> (BluntMenu v1.3).</p>
+<div class="toc"><ul><li><a href="#start-here">Start here</a></li><li><a href="#the-header">The header</a></li><li><a href="#menus-and-rows">Menus and rows</a></li><li><a href="#time-waiting-and-events">Time, waiting and events</a></li><li><a href="#messages-keys-and-saving">Messages, keys and saving</a></li><li><a href="#you">You</a></li><li><a href="#spawning-and-finding-things">Spawning and finding things</a></li><li><a href="#things-peds-vehicles-objects">Things: peds, vehicles, objects</a></li><li><a href="#the-world">The world</a></li><li><a href="#drawing">Drawing</a></li><li><a href="#bluntmenus-own-options">BluntMenu&#x27;s own options</a></li><li><a href="#limits-and-what-a-script-cant-do">Limits, and what a script can&#x27;t do</a></li><li><a href="#when-it-doesnt-work">When it doesn&#x27;t work</a></li></ul></div>
+<h2 id="start-here">Start here</h2>
+<ol><li>Make a text file <code>My Menu.lua</code> in <code>mods\BluntMenu\lua</code>:
+<pre><code class="lang-lua">-- name: My Menu
+-- author: You
+-- version: 1.0
+-- api: 1
+
+local menu = blunt.menu(&quot;My Menu&quot;, &quot;What it&#x27;s for.&quot;)
+
+menu:button(&quot;Say Hello&quot;, &quot;Shows a message.&quot;, function()
+  blunt.notify(&quot;Hello from Lua&quot;)
+end)</code></pre></li><li>In the game open <strong>Lua Menus</strong> and press <strong>Reload Scripts</strong>.</li><li>Your menu is at the top of that page. Change the file, press Reload Scripts again, and the new version runs.</li></ol>
+<p>Thirteen examples come with BluntMenu, switched off. Start with <em>Hello Menu</em> (one of each kind of row); the others are small finished menus: a checkpoint race, a drag timer, a dog pack, tag, fireworks and more. Switch them on in <strong>Lua Menus</strong> with <strong>Run ...</strong>, and copy from them.</p>
+<p>To share a menu, send the <code>.lua</code> file. To use someone else's, put it in the same folder.</p>
+<h2 id="the-header">The header</h2>
+<p>Comments in the first lines of the file. All of them are optional.</p>
+<div class="wide"><table><thead><tr><th>Line</th><th>What it does</th></tr></thead><tbody><tr><td><code>-- name: My Menu</code></td><td>the name shown in Lua Menus (otherwise the file's name)</td></tr><tr><td><code>-- author: You</code></td><td>shown with the script</td></tr><tr><td><code>-- version: 1.0</code></td><td>shown with the script</td></tr><tr><td><code>-- api: 1</code></td><td>the API it was written for. An older BluntMenu then says so instead of failing halfway</td></tr><tr><td><code>-- start: off</code></td><td>off until somebody switches it on. Without it, a new script starts on its own</td></tr></tbody></table></div>
+<p><code>blunt.api</code> is the API number and <code>blunt.version</code> the menu's version.</p>
+<h2 id="menus-and-rows">Menus and rows</h2>
+<p><code>blunt.menu(title, description)</code> makes a menu on the Lua Menus page and returns it. Then add rows, with a colon:</p>
+<div class="wide"><table><thead><tr><th>Call</th><th>The function you give gets</th></tr></thead><tbody><tr><td><code>menu:button(label, description, fn)</code></td><td>nothing</td></tr><tr><td><code>menu:toggle(label, description, on, fn)</code></td><td><code>true</code> or <code>false</code></td></tr><tr><td><code>menu:number(label, description, value, min, max, step, fn)</code></td><td>the number</td></tr><tr><td><code>menu:choice(label, description, list, index, fn)</code></td><td>the index (from 1) and the text</td></tr><tr><td><code>menu:text(label, value, description)</code></td><td>(<code>value</code> is text, or a function that returns it, asked 4 times a second while you look at the page)</td></tr><tr><td><code>menu:submenu(label, description)</code></td><td>(returns a new menu to add rows to)</td></tr></tbody></table></div>
+<p>Except for a button's, the functions are optional. More for menus:</p>
+<ul><li><code>menu:clear()</code> takes every row off, to build the menu anew.</li><li><code>menu:setTitle(title)</code> renames it.</li><li><code>menu:open()</code> opens it on the screen. It returns false while the menu is brand new: it can open from the next frame on.</li></ul>
+<p>Every row call except <code>submenu</code> returns the row:</p>
+<ul><li><code>row:get()</code> returns its value (a choice: the index and the text).</li><li><code>row:set(value)</code> changes it, <strong>without</strong> calling its function.</li><li><code>row:setLabel(label, description)</code> renames it.</li></ul>
+<pre><code class="lang-lua">local speed = menu:number(&quot;Speed&quot;, &quot;In m/s.&quot;, 20, 5, 60, 5)
+menu:button(&quot;Go&quot;, &quot;Sends your car off.&quot;, function()
+  local car = blunt.player.vehicle()
+  if car then car:setSpeed(speed:get()) end
+end)</code></pre>
+<h2 id="time-waiting-and-events">Time, waiting and events</h2>
+<div class="wide"><table><thead><tr><th>Call</th><th>What it does</th></tr></thead><tbody><tr><td><code>blunt.time()</code></td><td>seconds, counting up</td></tr><tr><td><code>blunt.after(seconds, fn)</code></td><td>runs <code>fn</code> once, later. Returns an id</td></tr><tr><td><code>blunt.every(seconds, fn)</code></td><td>runs <code>fn</code> again and again. Returns an id</td></tr><tr><td><code>blunt.cancel(id)</code></td><td>stops an <code>after</code> or <code>every</code></td></tr><tr><td><code>blunt.start(fn)</code></td><td>runs <code>fn</code> from the next frame on, and lets it wait</td></tr><tr><td><code>blunt.wait(seconds)</code></td><td>waits. <strong>Only inside <code>blunt.start</code></strong>. Without a number: until the next frame</td></tr><tr><td><code>blunt.onTick(fn)</code></td><td>runs <code>fn(dt)</code> every frame; <code>dt</code> is the seconds since the last one</td></tr><tr><td><code>blunt.onDraw(fn)</code></td><td>runs <code>fn</code> when the screen is drawn (<a href="#drawing">Drawing</a>)</td></tr><tr><td><code>blunt.onStop(fn)</code></td><td>runs <code>fn</code> when the script is switched off, reloaded, or Turn Everything Off is pressed (not after an error)</td></tr></tbody></table></div>
+<pre><code class="lang-lua">blunt.start(function()
+  for i = 3, 1, -1 do
+    blunt.notify(&quot;Boom in &quot; .. i)
+    blunt.wait(1)
+  end
+  local x, y, z = blunt.player.offset(0, 25, 0)
+  if x then blunt.world.explosion(x, y, z) end
+end)</code></pre>
+<p>Frames aren't equally long on every PC, so use <code>dt</code> or <code>blunt.time()</code> for anything that moves. Prefer <code>every</code> to <code>onTick</code> when a few times a second is enough.</p>
+<h2 id="messages-keys-and-saving">Messages, keys and saving</h2>
+<ul><li><code>blunt.notify(text)</code> shows a message (5 a second at most).</li><li><code>blunt.log(...)</code> writes to BluntMenu's log file. <code>print</code> does the same.</li><li><code>blunt.key(name)</code> is true while a key is down, <code>blunt.keyPressed(name)</code> in the frame it goes down. Ask <code>keyPressed</code> from <code>onTick</code>.</li><li><code>blunt.menuOpen()</code> is true while BluntMenu is open: a good reason to ignore keys.</li><li><code>blunt.save(name, value)</code> keeps text, a number or true / false in a file of this script's own; <code>nil</code> removes it.</li><li><code>blunt.load(name, default)</code> returns it, or <code>default</code>.</li></ul>
+<p><strong>Keys:</strong> <code>A</code> to <code>Z</code>, <code>0</code> to <code>9</code>, <code>F1</code> to <code>F12</code>, <code>SPACE</code>, <code>SHIFT</code>, <code>CTRL</code>, <code>ALT</code>, <code>TAB</code>, <code>ENTER</code>, <code>UP</code>, <code>DOWN</code>, <code>LEFT</code>, <code>RIGHT</code>, <code>INSERT</code>, <code>DELETE</code>, <code>HOME</code>, <code>END</code>, <code>PAGEUP</code>, <code>PAGEDOWN</code>, <code>MOUSE1</code> (left), <code>MOUSE2</code> (right), <code>MOUSE3</code> (middle).</p>
+<p>Names for <code>save</code> are letters, digits, <code>_</code>, <code>-</code> and <code>.</code>. A script can keep 200 values, text up to 4,000 characters.</p>
+<h2 id="you">You</h2>
+<p>Positions are three numbers, <code>x, y, z</code>, in metres. Headings are degrees. Speeds are metres a second (times 3.6 for km/h).</p>
+<div class="wide"><table><thead><tr><th>Call</th><th>What it does</th></tr></thead><tbody><tr><td><code>blunt.player.ped()</code></td><td>you, as a <a href="#things-peds-vehicles-objects">thing</a></td></tr><tr><td><code>blunt.player.position()</code></td><td><code>x, y, z</code></td></tr><tr><td><code>blunt.player.teleport(x, y, z)</code></td><td>goes there. Without <code>z</code>: onto the ground</td></tr><tr><td><code>blunt.player.heading()</code>, <code>blunt.player.setHeading(degrees)</code></td><td>where you face</td></tr><tr><td><code>blunt.player.look()</code></td><td>the camera's direction, <code>x, y, z</code> of length 1</td></tr><tr><td><code>blunt.player.offset(right, forward, up)</code></td><td>the place that far from you, <code>x, y, z</code></td></tr><tr><td><code>blunt.player.health()</code></td><td>your health and the most it can be</td></tr><tr><td><code>blunt.player.heal(amount)</code></td><td>heals you; without a number, fully</td></tr><tr><td><code>blunt.player.wanted()</code>, <code>blunt.player.setWanted(stars)</code></td><td>0 to 5</td></tr><tr><td><code>blunt.player.vehicle()</code></td><td>what you're in, or nil</td></tr><tr><td><code>blunt.player.enter(vehicle, seat)</code></td><td>puts you in; seat 0 is the driver's</td></tr><tr><td><code>blunt.player.giveWeapon(name)</code></td><td>gives the first weapon whose name fits; returns true and its name</td></tr><tr><td><code>blunt.player.runSpeed(times)</code></td><td>1 to 5; without a number, returns it</td></tr></tbody></table></div>
+<h2 id="spawning-and-finding-things">Spawning and finding things</h2>
+<pre><code class="lang-lua">blunt.spawn.ped(&quot;m_coa_dog_m_00&quot;, function(dog)
+  if dog then dog:follow(blunt.player.ped()) end
+end)</code></pre>
+<ul><li><code>blunt.spawn.vehicle(model, x, y, z, heading, fn)</code></li><li><code>blunt.spawn.ped(model, x, y, z, heading, fn)</code></li><li><code>blunt.spawn.object(model, x, y, z, heading, fn)</code> (an object ignores the heading: use <code>setHeading</code> in <code>fn</code>)</li><li>the short form of all three: <code>(model, fn)</code>, right in front of you</li><li><code>blunt.spawn.clear()</code> removes everything this script spawned</li></ul>
+<p>The game needs a moment to load a model, so the thing arrives in <code>fn</code>, not as a result. The call itself returns <code>true</code>, or <code>false</code> and the reason. Model names are the ones in BluntMenu's own lists, <code>mods\BluntMenu\vehicles.txt</code>, <code>peds.txt</code> and <code>objects.txt</code>. If the game couldn't make it after all, <code>fn</code> is never called.</p>
+<ul><li><code>blunt.nearby.peds(radius, most)</code> and <code>blunt.nearby.vehicles(radius, most)</code> return lists (radius up to 150 m, 48 things at most), without you.</li><li><code>blunt.aim(range)</code> returns what the middle of the screen points at: <code>x, y, z, thing</code>. <code>thing</code> is nil for walls and ground; everything is nil for the sky.</li></ul>
+<pre><code class="lang-lua">for _, ped in ipairs(blunt.nearby.peds(20)) do ped:handsUp(5) end</code></pre>
+<h2 id="things-peds-vehicles-objects">Things: peds, vehicles, objects</h2>
+<p>A thing you keep can disappear: the game cleans up. Every call on a thing that's gone is harmless and returns <code>false</code> or nothing.</p>
+<p><strong>Anything</strong></p>
+<div class="wide"><table><thead><tr><th>Call</th><th></th></tr></thead><tbody><tr><td><code>thing:exists()</code>, <code>thing:kind()</code></td><td>is it still there; <code>&quot;ped&quot;</code>, <code>&quot;vehicle&quot;</code> or <code>&quot;object&quot;</code></td></tr><tr><td><code>thing:position()</code>, <code>thing:setPosition(x, y, z)</code></td><td></td></tr><tr><td><code>thing:heading()</code>, <code>thing:setHeading(degrees)</code></td><td></td></tr><tr><td><code>thing:velocity()</code>, <code>thing:setVelocity(x, y, z)</code></td><td>150 m/s at most; somebody on their feet is thrown that way</td></tr><tr><td><code>thing:speed()</code></td><td></td></tr><tr><td><code>thing:freeze(on)</code></td><td>holds it where it is</td></tr><tr><td><code>thing:setAlpha(0 to 255)</code></td><td>see-through to solid</td></tr><tr><td><code>thing:health()</code>, <code>thing:setHealth(number)</code>, <code>thing:dead()</code></td><td></td></tr><tr><td><code>thing:delete()</code></td><td>your script's own things, and ordinary people and cars of the street. Never you, the car you're in, or what BluntMenu or a mission made</td></tr></tbody></table></div>
+<p>None of the calls that change a thing work on you: use <code>blunt.player</code>.</p>
+<p><strong>Peds</strong> (not you)</p>
+<div class="wide"><table><thead><tr><th>Call</th><th></th></tr></thead><tbody><tr><td><code>ped:follow(thing, distance)</code></td><td></td></tr><tr><td><code>ped:goTo(x, y, z, speed)</code></td><td>speed 1 walks, 3 runs</td></tr><tr><td><code>ped:attack(ped)</code>, <code>ped:flee(ped)</code></td><td>without a ped: you</td></tr><tr><td><code>ped:wander()</code>, <code>ped:stop()</code></td><td></td></tr><tr><td><code>ped:handsUp(seconds)</code></td><td></td></tr><tr><td><code>ped:enter(vehicle, seat)</code></td><td>at once; seat 0 is the driver's (without a number: beside the driver)</td></tr><tr><td><code>ped:vehicle()</code></td><td>what they're in, or nil (works on you too)</td></tr></tbody></table></div>
+<p><strong>Vehicles</strong></p>
+<div class="wide"><table><thead><tr><th>Call</th><th></th></tr></thead><tbody><tr><td><code>car:repair()</code></td><td></td></tr><tr><td><code>car:paint(&quot;#2E8B3D&quot;)</code></td><td></td></tr><tr><td><code>car:setSpeed(speed)</code></td><td>below 0 is backwards</td></tr><tr><td><code>car:engine(on)</code></td><td></td></tr><tr><td><code>car:driver()</code></td><td>the ped at the wheel, or nil</td></tr><tr><td><code>car:drive(x, y, z, speed)</code></td><td>its driver takes it there (needs a driver who isn't you)</td></tr></tbody></table></div>
+<h2 id="the-world">The world</h2>
+<div class="wide"><table><thead><tr><th>Call</th><th>What it does</th></tr></thead><tbody><tr><td><code>blunt.world.time()</code>, <code>blunt.world.setTime(hour, minute)</code></td><td>the game's clock</td></tr><tr><td><code>blunt.world.setWeather(name)</code></td><td>a name from BluntMenu's Weather page; returns false if there's none like it</td></tr><tr><td><code>blunt.world.setGravity(level)</code></td><td><code>&quot;normal&quot;</code>, <code>&quot;low&quot;</code>, <code>&quot;very low&quot;</code> or <code>&quot;off&quot;</code></td></tr><tr><td><code>blunt.world.gameSpeed(speed)</code></td><td>0.1 (slow motion) to 1; without a number, returns it</td></tr><tr><td><code>blunt.world.explosion(x, y, z, power)</code></td><td>power 0 to 3</td></tr><tr><td><code>blunt.world.fire(x, y, z, seconds)</code></td><td>up to 30 seconds</td></tr><tr><td><code>blunt.world.ground(x, y, z)</code></td><td>the height of the ground below that place</td></tr><tr><td><code>blunt.world.distance(x1, y1, z1, x2, y2, z2)</code></td><td>metres</td></tr></tbody></table></div>
+<p>Explosions and fires together: 10 a second at most.</p>
+<h2 id="drawing">Drawing</h2>
+<p>Only inside <code>blunt.onDraw</code>, every frame anew. The screen goes from 0 to 1: <code>0.5, 0.5</code> is its middle.</p>
+<div class="wide"><table><thead><tr><th>Call</th><th>What it draws</th></tr></thead><tbody><tr><td><code>blunt.draw.text(text, x, y, size, colour, align)</code></td><td><code>size</code> is a part of the screen's height (0.018 is normal), <code>align</code> is <code>&quot;left&quot;</code>, <code>&quot;center&quot;</code> or <code>&quot;right&quot;</code></td></tr><tr><td><code>blunt.draw.rect(x, y, width, height, colour)</code></td><td>a box, from its top left corner</td></tr><tr><td><code>blunt.draw.line3d(x1, y1, z1, x2, y2, z2, colour, width)</code></td><td>a line in the world</td></tr><tr><td><code>blunt.draw.ring(x, y, z, radius, colour)</code></td><td>a flat ring in the world</td></tr><tr><td><code>blunt.draw.label(x, y, z, text, colour)</code></td><td>text at a place in the world</td></tr></tbody></table></div>
+<p>A colour is <code>&quot;#RRGGBB&quot;</code>, or <code>&quot;#RRGGBBAA&quot;</code> with how solid it is at the end. A script can draw 400 things a frame.</p>
+<h2 id="bluntmenus-own-options">BluntMenu's own options</h2>
+<ul><li><code>blunt.option.set(page, label, on)</code> flips one of the menu's switches.</li><li><code>blunt.option.press(page, label)</code> presses one of its buttons.</li></ul>
+<p>Both take the English page title and label as the menu shows them, and return false if there is no such option:</p>
+<pre><code class="lang-lua">blunt.option.set(&quot;Self&quot;, &quot;God Mode&quot;, true)</code></pre>
+<p>These options stay as you leave them when your script stops; put them back in <code>blunt.onStop</code> if you want that. Options that unload, reload, reset, delete, install or update something, and the Workshop, addon and Lua pages, are out of reach.</p>
+<h2 id="limits-and-what-a-script-cant-do">Limits, and what a script can't do</h2>
+<p>A script gets the <code>blunt</code> table and the harmless part of Lua 5.4: <code>string</code>, <code>table</code>, <code>math</code>, <code>utf8</code>, <code>coroutine</code>, and basics like <code>pairs</code>, <code>pcall</code> and <code>load</code>. There are <strong>no files, no internet, no programs, no <code>require</code>, and no direct game natives</strong>: <code>io</code>, <code>os</code>, <code>debug</code> and <code>package</code> don't exist. <code>blunt.save</code> is the only thing that writes to disk, apart from the log.</p>
+<p>A script from a stranger still plays with your game: it can spawn, blow up, teleport you and press menu options. If you don't like what one does, switch it off.</p>
+<div class="wide"><table><thead><tr><th>What</th><th>Most</th></tr></thead><tbody><tr><td>Time for one call</td><td>about a quarter of a second (a second while the file loads)</td></tr><tr><td>Time a frame</td><td>a script that keeps taking over 12 ms a frame is stopped</td></tr><tr><td>Memory</td><td>32 MB</td></tr><tr><td>Spawned things alive</td><td>30 a script, 8 being made at once</td></tr><tr><td>Menus, rows in a menu</td><td>64, 300</td></tr><tr><td>Timers; things waiting</td><td>200; 200</td></tr><tr><td>File size; scripts</td><td>512 KB; 40</td></tr></tbody></table></div>
+<p>When a script stops, for whatever reason, BluntMenu removes what it spawned and puts back the run speed, gravity, game speed and weather if the script changed them. The time of day, weapons, paint and menu options stay.</p>
+<p>Also not available: <code>collectgarbage</code>, <code>string.dump</code>, <code>__gc</code>, compiled Lua files, and <code>table</code> functions on tables with <code>__len</code>.</p>
+<h2 id="when-it-doesnt-work">When it doesn't work</h2>
+<p>An error stops only that script. <strong>Lua Menus</strong> shows it as <em>Stopped</em>; its description has the file, the line and the reason, and so does BluntMenu's log. Fix the file and press <strong>Reload Scripts</strong>.</p>
+<div class="wide"><table><thead><tr><th>It says</th><th>It means</th></tr></thead><tbody><tr><td><code>attempt to index a nil value</code></td><td>the thing isn't there. <code>blunt.player.vehicle()</code> is nil on foot: check with <code>if car then</code></td></tr><tr><td><code>blunt.wait works only in a function run with blunt.start</code></td><td>put the code in <code>blunt.start(function() ... end)</code></td></tr><tr><td><code>blunt.draw works only in a function given to blunt.onDraw</code></td><td>drawing has to be done every frame, from there</td></tr><tr><td><code>it took too long (an endless loop?)</code></td><td>a loop never ends. Use <code>blunt.wait</code> in a <code>blunt.start</code> function</td></tr><tr><td><code>calling &#x27;button&#x27; on bad self</code></td><td><code>menu.button(...)</code> with a dot: it's a colon, <code>menu:button(...)</code></td></tr></tbody></table></div>
+<footer>BluntMenu Lua manual &middot; PC build</footer>
+</main>
+</body>
+</html>

@@ -2,6 +2,8 @@
 release/
 UPLOAD.bat
 upload.ps1
+*.zip
+*.elf
 *.log
 *.ini
 *.asi

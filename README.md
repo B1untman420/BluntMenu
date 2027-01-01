@@ -82,6 +82,26 @@ The game protects some people from you. **People → Everyone Can Die** lifts th
 
 It’s still experimental. Killing story people on a mission can fail it, so keep a separate save.
 
+## New in v2.6.10
+
+**Bombs that really blow up**: rockets, airstrikes, bombs and car cannons used fire bottles instead of real explosions. That's fixed. You can also pick the kind of explosion by name now.
+Airstrikes refuse to land right on top of you.
+
+New options. They still need testing in the real game, so tell us on Discord when one does nothing.
+
+- **Air Moves** (Self): double and triple jump, a dash in the air, a wingsuit glide and endless parachutes.
+- **Car Stunts** (Vehicle): kickflip, backflip, front flip, bunny hop, 360 spin, launch and slingshot. Drive on two wheels, bounce cars away like pinballs, slow motion jumps, and hook up a trailer.
+- **Rockets I Steer** (Weapons > Bullets & Gun Modes): every shot also sends a rocket that follows your camera.
+- **Auto Fire** and **Night Vision While Aiming** (same page).
+- **Attackers** (Fun & Chaos): send up to 8 people at a time after you, on foot or in cars, with fists, pistols or rifles. One press calls them off.
+- **Effects** (Fun & Chaos): 15 looks such as fire, sparks, snow and butterflies, on you, on your car or where you look.
+- **Cash Rain** and **Nuke My Waypoint** (Fun & Chaos > Disasters & Chaos).
+- **Two-Person Animations** (People): 17 slaps, shoves and takedowns with whoever stands near you.
+- **Camera Shake** and **Minimap Zoom** (Visuals & Camera).
+- **French** (Settings > Language): everything BluntMenu added is in French now. It was still in English before. Reload the menu or restart the game after you switch.
+
+Turn Everything Off now also removes the people and cars that rained down.
+
 ## New in v2.6.9
 
 Six new things. They still need testing in the real game, so tell us on Discord when one does nothing.
